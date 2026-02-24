@@ -1,0 +1,214 @@
+/* ============================================================
+   HERO.CSS — Full-screen landing section
+   ============================================================ */
+
+#home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* ── BACKGROUND LAYERS ── */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 40% at 50% 60%, rgba(17, 24, 39, 0.8) 0%, transparent 70%),
+    radial-gradient(ellipse 80% 50% at 30% 80%, rgba(0, 240, 255, 0.04) 0%, transparent 60%),
+    linear-gradient(180deg, #0f0f14 0%, #111827 40%, #0f1520 70%, #0f0f14 100%);
+}
+
+.skyline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 35vh;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 300' preserveAspectRatio='none'%3E%3Cpath d='M0,300 L0,200 L20,200 L20,180 L30,180 L30,160 L40,160 L40,180 L50,180 L50,200 L60,200 L60,150 L70,150 L70,120 L80,120 L80,100 L85,100 L85,90 L90,90 L90,80 L95,80 L95,60 L97,60 L97,50 L100,50 L100,45 L103,45 L103,50 L106,50 L106,80 L110,80 L110,100 L115,100 L115,140 L120,140 L120,120 L125,120 L125,100 L130,100 L130,120 L135,120 L135,140 L140,140 L140,200 L160,200 L160,180 L165,180 L165,160 L170,160 L170,140 L175,140 L175,120 L180,120 L180,140 L185,140 L185,160 L190,160 L190,180 L200,180 L200,200 L210,200 L210,170 L215,170 L215,150 L220,150 L220,130 L225,130 L225,110 L230,110 L230,130 L235,130 L235,150 L240,150 L240,200 L260,200 L260,180 L265,180 L265,150 L270,150 L270,180 L280,180 L280,160 L290,160 L290,140 L295,140 L295,130 L300,130 L300,140 L305,140 L305,160 L310,160 L310,200 L330,200 L330,160 L335,160 L335,140 L340,140 L340,120 L345,120 L345,100 L350,100 L350,80 L352,80 L352,70 L355,70 L355,60 L358,60 L358,70 L361,70 L361,80 L365,80 L365,100 L370,100 L370,140 L375,140 L375,160 L380,160 L380,200 L400,200 L400,180 L410,180 L410,150 L420,150 L420,130 L430,130 L430,110 L440,110 L440,130 L450,130 L450,150 L460,150 L460,200 L480,200 L480,170 L490,170 L490,140 L500,140 L500,110 L510,110 L510,90 L515,90 L515,75 L520,75 L520,60 L523,60 L523,50 L526,50 L526,60 L530,60 L530,75 L535,75 L535,90 L540,90 L540,140 L550,140 L550,170 L560,170 L560,200 L580,200 L580,180 L590,180 L590,200 L600,200 L600,170 L610,170 L610,150 L620,150 L620,130 L630,130 L630,110 L640,110 L640,130 L650,130 L650,150 L660,150 L660,180 L670,180 L670,200 L690,200 L690,180 L700,180 L700,160 L710,160 L710,140 L715,140 L715,120 L720,120 L720,100 L722,100 L722,90 L725,90 L725,80 L728,80 L728,90 L731,90 L731,100 L735,100 L735,140 L740,140 L740,180 L750,180 L750,200 L770,200 L770,180 L780,180 L780,160 L790,160 L790,140 L800,140 L800,120 L810,120 L810,100 L815,100 L815,80 L820,80 L820,100 L825,100 L825,140 L830,140 L830,160 L840,160 L840,200 L860,200 L860,180 L870,180 L870,200 L890,200 L890,160 L900,160 L900,130 L910,130 L910,110 L920,110 L920,90 L925,90 L925,70 L930,70 L930,55 L933,55 L933,45 L936,45 L936,55 L940,55 L940,70 L945,70 L945,90 L950,90 L950,130 L960,130 L960,170 L970,170 L970,200 L990,200 L990,180 L1000,180 L1000,160 L1010,160 L1010,200 L1030,200 L1030,170 L1040,170 L1040,150 L1050,150 L1050,130 L1060,130 L1060,110 L1070,110 L1070,130 L1080,130 L1080,160 L1090,160 L1090,200 L1110,200 L1110,180 L1120,180 L1120,200 L1140,200 L1140,170 L1150,170 L1150,150 L1160,150 L1160,130 L1170,130 L1170,110 L1180,110 L1180,90 L1183,90 L1183,75 L1186,75 L1186,60 L1190,60 L1190,50 L1193,50 L1193,45 L1196,45 L1196,50 L1200,50 L1200,60 L1205,60 L1205,75 L1210,75 L1210,90 L1215,90 L1215,130 L1220,130 L1220,160 L1230,160 L1230,200 L1250,200 L1250,180 L1260,180 L1260,200 L1280,200 L1280,170 L1290,170 L1290,150 L1300,150 L1300,180 L1310,180 L1310,200 L1330,200 L1330,160 L1340,160 L1340,180 L1360,180 L1360,200 L1380,200 L1380,180 L1390,180 L1390,200 L1440,200 L1440,300 Z' fill='%230a0e18'/%3E%3C/svg%3E") bottom/cover no-repeat;
+  opacity: 0.9;
+}
+
+.fog {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50vh;
+  background: linear-gradient(to top, rgba(15, 15, 20, 0.8) 0%, transparent 100%);
+}
+
+/* ── FOG WISPS ── */
+.fog-wisp {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.06;
+  animation: wisps 20s infinite alternate ease-in-out;
+}
+
+.fog-wisp:nth-child(1) { width: 600px; height: 200px; background: var(--cyan); bottom: 100px; left: -100px; animation-duration: 25s; }
+.fog-wisp:nth-child(2) { width: 500px; height: 180px; background: #5588ff;    bottom: 50px;  right: -50px;  animation-duration: 30s; animation-delay: -10s; }
+.fog-wisp:nth-child(3) { width: 800px; height: 150px; background: var(--cyan); bottom: 150px; left: 30%;     animation-duration: 35s; animation-delay: -15s; }
+
+@keyframes wisps {
+  from { transform: translateX(-30px) scaleY(1); }
+  to   { transform: translateX(30px)  scaleY(1.2); }
+}
+
+/* ── SCANLINES ── */
+.scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg, transparent, transparent 2px,
+    rgba(0, 0, 0, 0.03) 2px, rgba(0, 0, 0, 0.03) 4px
+  );
+  pointer-events: none;
+}
+
+/* ── CIPHER TEXT DECORATION ── */
+.cipher-line {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+  color: rgba(0, 240, 255, 0.06);
+  overflow: hidden;
+  white-space: nowrap;
+  position: absolute;
+  left: 0;
+  right: 0;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* ── HERO CONTENT ── */
+.hero-content {
+  position: relative;
+  z-index: 10;
+  opacity: 0;
+  animation: heroReveal 1s 4s forwards;
+}
+
+@keyframes heroReveal {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.4em;
+  color: var(--cyan);
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.hero-name {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 8vw, 8rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  text-shadow: 0 0 80px rgba(0, 240, 255, 0.2);
+  margin-bottom: 0.5rem;
+}
+
+.hero-name .accent {
+  color: var(--cyan);
+}
+
+.hero-sub {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  color: var(--white-dim);
+  margin-bottom: 2.5rem;
+  letter-spacing: 0.05em;
+}
+
+.hero-tagline {
+  font-family: var(--font-mono);
+  font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+  color: var(--white-dim);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.1em;
+}
+
+/* ── TYPING ANIMATION ── */
+.hero-typing-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 2rem;
+}
+
+.hero-typing-prefix {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--cyan);
+}
+
+#typing-text {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--white);
+  min-width: 120px;
+  text-align: left;
+}
+
+.cursor-blink {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  background: var(--cyan);
+  margin-left: 2px;
+  vertical-align: middle;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* ── SCROLL INDICATOR ── */
+.hero-scroll {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0;
+  animation: heroReveal 1s 5s forwards;
+}
+
+.scroll-line {
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, var(--cyan), transparent);
+  animation: scrollPulse 2s infinite;
+}
+
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.3; transform: scaleY(1); }
+  50%       { opacity: 1;   transform: scaleY(1.1); }
+}
+
+.scroll-label {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  color: var(--white-faint);
+  text-transform: uppercase;
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+  margin-top: 0.5rem;
+}

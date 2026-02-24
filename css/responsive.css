@@ -1,0 +1,141 @@
+/* ============================================================
+   RESPONSIVE.CSS — Mobile & tablet breakpoints
+   ============================================================ */
+
+/* ── TABLET (≤ 1024px) ── */
+@media (max-width: 1024px) {
+  .skills-network {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mind-palace-grid {
+    gap: 4rem;
+  }
+}
+
+/* ── MOBILE NAV (≤ 768px) ── */
+@media (max-width: 768px) {
+  /* Show hamburger, hide desktop links */
+  .nav-links {
+    display: none;
+  }
+
+  .nav-hamburger {
+    display: flex;
+  }
+
+  nav {
+    padding: 1.2rem 1.5rem;
+  }
+}
+
+/* ── MOBILE (≤ 768px) ── */
+@media (max-width: 768px) {
+
+  /* Section padding */
+  .section-inner {
+    padding: 5rem 1.5rem;
+  }
+
+  /* Hero */
+  .hero-content {
+    padding: 0 1rem;
+  }
+
+  .cipher-line {
+    display: none; /* Too cramped on mobile */
+  }
+
+  /* Case files */
+  .cases-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Skills */
+  .skills-network {
+    grid-template-columns: 1fr;
+  }
+
+  /* Certifications */
+  .certs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Mind Palace */
+  .mind-palace-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .portrait-frame {
+    max-height: 400px;
+  }
+
+  /* Contact */
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .confidential-stamp {
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    padding: 0.5rem 1rem;
+  }
+
+  /* Modal */
+  .modal-overlay {
+    padding: 1rem;
+    align-items: flex-end;
+  }
+
+  .modal-box {
+    max-height: 85vh;
+    border-radius: 0;
+  }
+
+  .modal-header {
+    padding: 1.5rem 1.2rem 1rem;
+  }
+
+  .modal-body {
+    padding: 1rem 1.2rem 1.5rem;
+  }
+
+  .modal-links {
+    flex-direction: column;
+  }
+
+  .modal-link {
+    justify-content: center;
+  }
+}
+
+/* ── TOUCH DEVICES — cursor overrides ── */
+@media (pointer: coarse) {
+  body    { cursor: auto; }
+  a       { cursor: pointer; }
+  button  { cursor: pointer; }
+
+  .case-card   { cursor: pointer; }
+  .skill-node  { cursor: default; }
+  .contact-btn { cursor: pointer; }
+  .modal-close { cursor: pointer; }
+  .modal-link  { cursor: pointer; }
+  .cert-verify { cursor: pointer; }
+  .nav-links a { cursor: pointer; }
+}
+
+/* ── VERY SMALL (≤ 400px) ── */
+@media (max-width: 400px) {
+  .hero-name {
+    font-size: 3.5rem;
+  }
+
+  .hero-tagline {
+    font-size: 0.75rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+}

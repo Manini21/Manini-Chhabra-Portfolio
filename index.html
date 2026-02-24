@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manini Chhabra</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=JetBrains+Mono:wght@300;400;500&family=Barlow:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/cases.css" />
+  <link rel="stylesheet" href="css/modal.css" />
+  <link rel="stylesheet" href="css/skills.css" />
+  <link rel="stylesheet" href="css/certifications.css" />
+  <link rel="stylesheet" href="css/mindpalace.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ── CUSTOM CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ── INTRO SCREEN ── -->
+  <div id="intro">
+    <div id="intro-text"><span>"</span>"Operational Protocol Engaged."<span>"</span></div>
+  </div>
+
+  <!-- ── NAVIGATION ── -->
+  <nav>
+    <div class="nav-logo">Manini Chhabra</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#case-files">Projects</a></li>
+      <li><a href="#deduction-skills">Skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#mind-palace">Profile</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <!-- Mobile hamburger -->
+    <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile nav drawer -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#case-files" class="mobile-link">Case Files</a></li>
+      <li><a href="#deduction-skills" class="mobile-link">Deduction Skills</a></li>
+      <li><a href="#certifications" class="mobile-link">Credentials</a></li>
+      <li><a href="#mind-palace" class="mobile-link">Mind Palace</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       HERO
+  ═══════════════════════════════════ -->
+  <section id="home">
+    <div class="hero-bg"></div>
+    <div class="fog-wisp"></div>
+    <div class="fog-wisp"></div>
+    <div class="fog-wisp"></div>
+    <div class="skyline"></div>
+    <div class="fog"></div>
+    <div class="scanlines"></div>
+    <div class="cipher-line" style="top:20%;">
+      01001000 01100101 01101100 01101100 01101111 00100000 01010111 01101111 01110010 01101100 01100100
+      44617461 20697320 6d792065 76696465 6e636520 4c6f6769 6320697320 6d792077 6561706f 6e
+    </div>
+    <div class="cipher-line" style="bottom:40%;">
+      SIGINT // OSINT // HUMINT // CLASSIFIED // ENCRYPTED // REDACTED // ACCESS LEVEL: ALPHA // CLEARANCE: GRANTED //
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">// Software Engineer — Systems Active</div>
+      <h1 class="hero-name">
+  <span class="first-name"><span class="accent">M</span>ANINI</span>
+  <span class="last-name">
+    <span class="accent">C</span>HHABRA
+  </span>
+</h1>
+
+      <p class="hero-sub">Software Developer</p>
+      <p class="hero-tagline">"Code is my evidence. Logic is my weapon."</p>
+      <div class="hero-typing-wrap">
+        <span class="hero-typing-prefix">&gt;&gt;</span>
+        <span id="typing-text"></span>
+        <span class="cursor-blink"></span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span class="scroll-label"></span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CASE FILES
+  ═══════════════════════════════════ -->
+  <section id="case-files">
+    <div class="section-inner">
+      <div class="section-label reveal">Mission Archive</div>
+      <h2 class="section-title reveal">Executed Systems</h2>
+      <div class="section-divider reveal"></div>
+
+      <div class="cases-grid">
+        <!-- CASE 01 -->
+        <div class="case-card reveal" data-case="0">
+          <div class="case-header">
+            <span class="case-number">CASE — 01</span>
+            <span class="case-status solved">● Solved</span>
+          </div>
+          <h3 class="case-title">Ame no Melody</h3>
+          <div class="case-field">
+            <div class="case-field-label">Problem</div>
+            <div class="case-field-value">Static weather apps lack emotional engagement.</div>
+          </div>
+          <div class="case-field">
+            <div class="case-field-label">Deduction</div>
+            <div class="case-field-value">Anime-themed interface bridges data and feeling.</div>
+          </div>
+          <div class="case-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">Weather API</span>
+          </div>
+          <div class="case-hover-overlay">
+            <div class="case-hover-text">Open Dossier →</div>
+          </div>
+        </div>
+
+        <!-- CASE 02 -->
+        <div class="case-card reveal" data-case="1" style="transition-delay:0.1s">
+          <div class="case-header">
+            <span class="case-number">CASE — 02</span>
+            <span class="case-status investigating">● Solved</span>
+          </div>
+          <h3 class="case-title">Collaborative Reak Time Whiteboard</h3>
+          <div class="case-field">
+            <div class="case-field-label">Objective</div>
+            <div class="case-field-value">Real-time collaboration with persistent sessions.</div>
+          </div>
+          <div class="case-field">
+            <div class="case-field-label">Deduction</div>
+            <div class="case-field-value">WebSocket-based real-time with persistent session storage.</div>
+          </div>
+          <div class="case-stack">
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">Express</span>
+            <span class="stack-tag">Socket.io</span>
+            <span class="stack-tag">Node.js</span>
+          </div>
+          <div class="case-hover-overlay">
+            <div class="case-hover-text">Open Dossier →</div>
+          </div>
+        </div>
+
+        <!-- CASE 03 -->
+        <div class="case-card reveal" data-case="2" style="transition-delay:0.2s">
+          <div class="case-header">
+            <span class="case-number">CASE — 03</span>
+            <span class="case-status active">● Solved</span>
+          </div>
+          <h3 class="case-title">Planner</h3>
+          <div class="case-field">
+            <div class="case-field-label">Problem</div>
+            <div class="case-field-value">Users struggle to visualize and plan complex workflows.</div>
+          </div>
+          <div class="case-field">
+            <div class="case-field-label">Deduction</div>
+            <div class="case-field-value">Visual workflow planning improves user understanding and task management.</div>
+          </div>
+          <div class="case-stack">
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">React Router DOM</span>
+            <span class="stack-tag">CSS3</span>
+          </div>
+          <div class="case-hover-overlay">
+            <div class="case-hover-text">Open Dossier →</div>
+          </div>
+        </div>
+
+        <!-- CASE 04 -->
+        <div class="case-card reveal" data-case="3" style="transition-delay:0.3s">
+          <div class="case-header">
+            <span class="case-number">CASE — 04</span>
+            <span class="case-status investigating">◐ In Progress</span>
+          </div>
+          <h3 class="case-title">Cloud Anomaly Detection</h3>
+          <div class="case-field">
+            <div class="case-field-label">Objective</div>
+            <div class="case-field-value">Detect and alert on anomalous behavior in cloud infrastructure.</div>
+          </div>
+          <div class="case-field">
+            <div class="case-field-label">Classification</div>
+            <div class="case-field-value">
+              <span class="redacted">████████████████</span> 
+            </div>
+          </div>
+          <div class="case-stack">
+            <span class="stack-tag">AWS</span>
+            <span class="stack-tag">Machine Learning</span>
+            <span class="stack-tag">Data Analysis</span>
+            <span class="stack-tag">Real-time Monitoring</span>
+          </div>
+          <div class="case-hover-overlay">
+            <div class="case-hover-text">Open Dossier →</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CASE MODAL
+  ═══════════════════════════════════ -->
+  <div class="modal-overlay" id="caseModal" role="dialog" aria-modal="true">
+    <div class="modal-box" id="modalBox">
+      <div class="modal-scan-line"></div>
+      <div class="modal-header">
+        <div>
+          <div class="modal-case-num" id="m-casenum"></div>
+          <div class="modal-title" id="m-title"></div>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-status-row">
+          <span class="modal-status" id="m-status"></span>
+        </div>
+        <div class="modal-section">
+          <div class="modal-section-label">// Overview</div>
+          <p id="m-intro"></p>
+        </div>
+        <div class="modal-section">
+          <div class="modal-section-label">// Problem Statement</div>
+          <p id="m-problem"></p>
+        </div>
+        <div class="modal-section">
+          <div class="modal-section-label">// Approach &amp; Deduction</div>
+          <p id="m-approach"></p>
+        </div>
+        <div class="modal-section">
+          <div class="modal-section-label">// Tech Stack</div>
+          <div class="modal-tags" id="m-tags"></div>
+        </div>
+        <div class="modal-links" id="m-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       DEDUCTION SKILLS
+  ═══════════════════════════════════ -->
+  <section id="deduction-skills">
+    <div class="section-inner">
+      <div class="section-label reveal">Deduction Skills</div>
+      <h2 class="section-title reveal">Core Stack</h2>
+      <div class="section-divider reveal"></div>
+      <p class="skills-intro reveal">
+        Technologies and frameworks leveraged to architect and deploy production-ready systems.
+      </p>
+      <div class="skills-network">
+        <div class="skill-node reveal">
+          <div class="skill-icon">⚡</div>
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-level">Primary Weapon</div>
+          <div class="skill-desc">From raw DOM manipulation to complex async flows. The language that thinks as fast as I do.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:88%"></div></div>
+        </div>
+        <div class="skill-node reveal" style="transition-delay:0.08s">
+          <div class="skill-icon">🧠</div>
+          <div class="skill-name">Data Structures & Algorithms</div>
+          <div class="skill-level">Core Deduction Engine</div>
+          <div class="skill-desc">The mental map that finds the optimal path through any problem space.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:82%"></div></div>
+        </div>
+        <div class="skill-node reveal" style="transition-delay:0.16s">
+          <div class="skill-icon">🗄️</div>
+          <div class="skill-name">MongoDB</div>
+          <div class="skill-level">Evidence Vault</div>
+          <div class="skill-desc">Flexible document storage for complex, interconnected data relationships.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:75%"></div></div>
+        </div>
+        <div class="skill-node reveal" style="transition-delay:0.24s">
+          <div class="skill-icon">⚛️</div>
+          <div class="skill-name">React</div>
+          <div class="skill-level">In Acquisition</div>
+          <div class="skill-desc">Component-driven UI architecture. Currently integrating into active operations.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:60%"></div></div>
+        </div>
+        <div class="skill-node reveal" style="transition-delay:0.32s">
+          <div class="skill-icon">☁️</div>
+          <div class="skill-name">Cloud Computing</div>
+          <div class="skill-level">Field Operations</div>
+          <div class="skill-desc">AWS infrastructure, serverless functions, and distributed system design.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:55%"></div></div>
+        </div>
+        <div class="skill-node reveal" style="transition-delay:0.40s">
+          <div class="skill-icon">🔬</div>
+          <div class="skill-name">Problem Solving</div>
+          <div class="skill-level">The Method</div>
+          <div class="skill-desc">Systematic decomposition. Lateral thinking. The art of seeing what others miss.</div>
+          <div class="skill-bar-wrap"><div class="skill-bar" style="width:85%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CERTIFICATIONS
+  ═══════════════════════════════════ -->
+  <section id="certifications">
+    <div class="section-inner">
+      <div class="section-label reveal">Credentials</div>
+      <h2 class="section-title reveal">Verified Intelligence</h2>
+      <div class="section-divider reveal"></div>
+
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <span class="cert-status verified">✓ Verified</span>
+          <div class="cert-badge">🎓</div>
+          <div class="cert-issuer">John Hopkins University</div>
+          <div class="cert-name">HTML, CSS and JavaScript for Web Developers</div>
+          <div class="cert-date">ISSUED: 2023</div>
+          <div class="cert-desc">Web development fundamentals including HTML, CSS, and JavaScript.</div>
+          <a href="https://drive.google.com/file/d/1AU8WeXMNkOUFJUmCfM-FZAxDVKLpuzRA/view?usp=sharing" target="_blank" class="cert-verify">→ Verify Credential</a>
+        </div>
+        <div class="cert-card reveal" style="transition-delay:0.3s">
+          <span class="cert-status progress">✓ Verified</span>
+          <div class="cert-badge">☁️</div>
+          <div class="cert-issuer">IBM</div>
+          <div class="cert-name"> Journey to Cloud: Envisioning your Solution</div>
+          <div class="cert-date">ISSUED: 2023</div>
+          <div class="cert-desc">Cloud fundamentals, core AWS services, security, and pricing models.</div>
+          <a href="https://www.credly.com/badges/f0683c33-848f-443d-8acd-87851b283d7e/public_url" target="_blank" class="cert-verify">→ Verify Credential</a>
+        </div>
+        <div class="cert-card reveal" style="transition-delay:0.1s">
+          <span class="cert-status verified">✓ Verified</span>
+          <div class="cert-badge">🌐</div>
+          <div class="cert-issuer">ETHNUS</div>
+          <div class="cert-name">MERN Full Stack Internship Program</div>
+          <div class="cert-date">ISSUED: 2025</div>
+          <div class="cert-desc">Full stack development using MongoDB, Express.js, React, and Node.js.</div>
+          <a href="https://drive.google.com/file/d/13eXyCOe9Xz-D40FDuB12_dk_882s_qVv/view?usp=sharing" target="_blank" class="cert-verify">→ Verify Credential</a>
+        </div>
+        <div class="cert-card reveal" style="transition-delay:0.2s">
+          <span class="cert-status verified">✓ Verified</span>
+          <div class="cert-badge">⚙️</div>
+          <div class="cert-issuer">AWS Educate</div>
+          <div class="cert-name">Introduction to Cloud 101</div>
+          <div class="cert-date">ISSUED: 2025</div>
+          <div class="cert-desc">Introduction to cloud computing concepts, AWS services, and best practices.</div>
+          <a href="https://www.credly.com/badges/3b45b727-3d97-424d-a35d-89b5ae00141c/public_url" target="_blank" class="cert-verify">→ Verify Credential</a>
+        </div>
+        
+        <!--
+        <div class="cert-card reveal" style="transition-delay:0.4s">
+          <span class="cert-status verified">✓ Verified</span>
+          <div class="cert-badge">🔬</div>
+          <div class="cert-issuer">The Odin Project</div>
+          <div class="cert-name">Full Stack JavaScript Path</div>
+          <div class="cert-date">ISSUED: 2024</div>
+          <div class="cert-desc">Node.js, Express, MongoDB, React, and Git. End-to-end capability across the full stack.</div>
+          <a href="https://www.theodinproject.com/" target="_blank" class="cert-verify">→ Verify Credential</a>
+        </div> 
+      
+        <div class="cert-card reveal" style="transition-delay:0.5s">
+          <span class="cert-status verified">✓ Verified</span>
+          <div class="cert-badge">🏆</div>
+          <div class="cert-issuer">100 Days of Code</div>
+          <div class="cert-name">Consistency Clearance — Level 100</div>
+          <div class="cert-date">COMPLETED: 2024</div>
+          <div class="cert-desc">100 consecutive days of deliberate code. Not a certification. A proof of will.</div>
+          <a href="https://github.com/" target="_blank" class="cert-verify">→ View Evidence</a>
+        </div>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       MIND PALACE
+  ═══════════════════════════════════ -->
+  <section id="mind-palace">
+    <div class="section-inner">
+      <div class="section-label reveal">Personnel File
+</div>
+      <h2 class="section-title reveal">About the Developer</h2>
+      <div class="section-divider reveal"></div>
+
+      <div class="mind-palace-grid">
+        <div class="portrait-side reveal">
+          <div class="portrait-frame">
+            <div class="portrait-silhouette">
+              <svg viewBox="0 0 300 500" xmlns="http://www.w3.org/2000/svg" fill="none">
+                <path d="M80,500 L80,280 C80,260 70,250 60,240 L20,210 C15,205 10,195 10,185 L10,140 C10,130 20,120 30,125 L75,145 C80,147 85,145 88,140 L100,110 C105,100 115,95 130,95 L170,95 C185,95 195,100 200,110 L212,140 C215,145 220,147 225,145 L270,125 C280,120 290,130 290,140 L290,185 C290,195 285,205 280,210 L240,240 C230,250 220,260 220,280 L220,500 Z" fill="#0d1218" stroke="rgba(0,240,255,0.15)" stroke-width="1"/>
+                <ellipse cx="150" cy="62" rx="35" ry="45" fill="#0d1218" stroke="rgba(0,240,255,0.15)" stroke-width="1"/>
+                <path d="M115,95 C120,105 130,110 150,112 C170,110 180,105 185,95" stroke="rgba(0,240,255,0.2)" stroke-width="1.5" fill="none"/>
+                <ellipse cx="140" cy="55" rx="20" ry="28" fill="rgba(180,190,210,0.05)"/>
+                <circle cx="138" cy="50" r="3" fill="rgba(0,240,255,0.15)"/>
+                <circle cx="162" cy="50" r="3" fill="rgba(0,240,255,0.1)"/>
+                <path d="M148,112 L148,500" stroke="rgba(0,240,255,0.06)" stroke-width="1"/>
+                <path d="M152,112 L152,500" stroke="rgba(0,240,255,0.06)" stroke-width="1"/>
+                <rect x="88" y="160" width="30" height="40" rx="2" fill="rgba(0,240,255,0.03)" stroke="rgba(0,240,255,0.08)" stroke-width="0.5"/>
+                <rect x="182" y="160" width="30" height="40" rx="2" fill="rgba(0,240,255,0.03)" stroke="rgba(0,240,255,0.08)" stroke-width="0.5"/>
+              </svg>
+            </div>
+            <div class="portrait-caption">SUBJECT: Manini Chhabra // Developer</div>
+          </div>
+          <div class="portrait-meta">
+            FILE: CLASSIFIED — CLEARANCE ALPHA<br>
+            THREAT LEVEL: NONE DETECTED
+          </div>
+        </div>
+
+        <div class="about-side reveal">
+          <p class="about-main-quote">
+            "I don't guess.<br>I observe.<br>I analyze.<br>I build."
+          </p>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">CHAPTER I</div>
+              <div class="timeline-title">Academic Foundation</div>
+              <div class="timeline-desc">Semester by semester growth. Strengthened core CS fundamentals while maintaining a decent GPA through disciplined study and structured learning.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">CHAPTER II</div>
+              <div class="timeline-title">Web Development</div>
+              <div class="timeline-desc"> Completed structured training in modern web development. Built responsive, real-world applications.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">CHAPTER III</div>
+              <div class="timeline-title">DSA Journey</div>
+              <div class="timeline-desc"> Exploring data structures and algorithms. Building clarity through steady practice.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">CHAPTER IV</div>
+              <div class="timeline-title">Cloud & Systems</div>
+              <div class="timeline-desc"> Exploring deployment, scalability, and system design beyond local development.</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">ONGOING</div>
+              <div class="timeline-title">Operation Continues
+
+</div>
+              <div class="timeline-desc">Cloud certifications. Open source. Every day, a new case to solve.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════ -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-label reveal">Contact</div>
+      <h2 class="section-title reveal">Encrypted Line</h2>
+      <div class="section-divider reveal"></div>
+
+      <p class="contact-heading reveal">
+        "Open to conversations,<br>collaborations, and ideas."
+      </p>
+
+      <div class="contact-grid reveal">
+        <a href="mailto: maninichhabra@gmail.com" class="contact-btn">
+          <div class="contact-btn-icon">✉️</div>
+          <div class="contact-btn-info">
+            <div class="contact-btn-label">// Encrypted Transmission</div>
+            <div class="contact-btn-text">maninichhabra@gmail.com</div>
+          </div>
+          <div class="contact-btn-arrow">→</div>
+        </a>
+        <a href="https://github.com/Manini21" class="contact-btn" target="_blank" rel="noopener">
+          <div class="contact-btn-icon">⚙️</div>
+          <div class="contact-btn-info">
+            <div class="contact-btn-label">// Evidence Repository</div>
+            <div class="contact-btn-text">github/maninichhabra</div>
+          </div>
+          <div class="contact-btn-arrow">→</div>
+        </a>
+        <a href="https://www.linkedin.com/in/manini-chhabra/" class="contact-btn" target="_blank" rel="noopener">
+          <div class="contact-btn-icon">🔗</div>
+          <div class="contact-btn-info">
+            <div class="contact-btn-label">// Formal Correspondence</div>
+            <div class="contact-btn-text">LinkedIn Profile</div>
+          </div>
+          <div class="contact-btn-arrow">→</div>
+        </a>
+      </div>
+
+      <div class="reveal">
+        <div class="confidential-stamp">
+          ⬛ Source Protected ⬛ Activity Logged ⬛ Access Controlled
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>
+      © 2026 <span>Manini Chhabra</span> Software Developer //
+      All Cases Logged // <span>Stay Curious</span>
+    </p>
+  </footer>
+
+  <!-- ── JAVASCRIPT MODULES ── -->
+  <script src="js/data.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/intro.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/animations.js"></script>
+
+</body>
+</html>

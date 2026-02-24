@@ -1,0 +1,205 @@
+/* ============================================================
+   BASE.CSS — Variables, Reset, Global, Grain, Sections, Footer
+   ============================================================ */
+
+/* ── CSS VARIABLES ── */
+:root {
+  --black:      #0f0f14;
+  --navy:       #111827;
+  --cold:       #1f2937;
+  --cyan:       #00f0ff;
+  --cyan-dim:   rgba(0, 240, 255, 0.15);
+  --cyan-glow:  rgba(0, 240, 255, 0.4);
+  --white:      #e5e7eb;
+  --white-dim:  rgba(229, 231, 235, 0.6);
+  --white-faint:rgba(229, 231, 235, 0.15);
+
+  --font-serif: 'Playfair Display', serif;
+  --font-mono:  'JetBrains Mono', monospace;
+  --font-sans:  'Barlow', sans-serif;
+
+  --transition-fast:   0.2s ease;
+  --transition-normal: 0.35s ease;
+  --transition-slow:   0.5s ease;
+}
+
+/* ── RESET ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  overflow-x: hidden;
+  cursor: none;
+  line-height: 1.6;
+}
+
+/* ── GRAIN OVERLAY ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 9000;
+}
+
+/* ── CURSOR ELEMENTS ── */
+.cursor {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: var(--cyan);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: screen;
+  transition: opacity 0.3s, width 0.2s, height 0.2s;
+  box-shadow: 0 0 10px var(--cyan), 0 0 20px rgba(0, 240, 255, 0.4);
+}
+
+.cursor-ring {
+  position: fixed;
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid rgba(0, 240, 255, 0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, border-color 0.3s, opacity 0.3s;
+}
+
+.touch-ripple {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  border: 2px solid var(--cyan);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9997;
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0.8;
+  animation: rippleOut 0.6s ease-out forwards;
+}
+
+@keyframes rippleOut {
+  to {
+    transform: translate(-50%, -50%) scale(2.2);
+    opacity: 0;
+  }
+}
+
+/* ── SECTION LAYOUT ── */
+section {
+  min-height: 100vh;
+  position: relative;
+}
+
+.section-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8rem 3rem;
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  color: var(--cyan);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.section-label::after {
+  content: '';
+  flex: 1;
+  max-width: 80px;
+  height: 1px;
+  background: var(--cyan);
+  opacity: 0.4;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+
+.section-divider {
+  width: 60px;
+  height: 2px;
+  background: var(--cyan);
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.section-divider::after {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--cyan);
+  filter: blur(6px);
+  opacity: 0.6;
+}
+
+/* ── SCROLL REVEAL ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── REDACTED TEXT ── */
+.redacted {
+  background: rgba(229, 231, 235, 0.15);
+  color: transparent;
+  user-select: none;
+  border-radius: 2px;
+  display: inline-block;
+  padding: 0 0.3rem;
+}
+
+/* ── FOOTER ── */
+footer {
+  padding: 3rem;
+  text-align: center;
+  border-top: 1px solid rgba(0, 240, 255, 0.06);
+}
+
+footer p {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  color: rgba(229, 231, 235, 0.2);
+}
+
+footer span {
+  color: var(--cyan);
+}

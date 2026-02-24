@@ -1,0 +1,129 @@
+/* ============================================================
+   SKILLS.CSS — Deduction Skills / Arsenal section
+   ============================================================ */
+
+#deduction-skills {
+  background: linear-gradient(180deg, var(--black) 0%, var(--navy) 50%, var(--black) 100%);
+}
+
+.skills-intro {
+  font-size: 1.05rem;
+  color: var(--white-dim);
+  max-width: 500px;
+  line-height: 1.8;
+  margin-bottom: 4rem;
+}
+
+/* ── SKILL GRID ── */
+.skills-network {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* ── SKILL NODE ── */
+.skill-node {
+  background: rgba(31, 41, 55, 0.5);
+  border: 1px solid rgba(0, 240, 255, 0.1);
+  padding: 1.5rem 1.5rem 1.2rem;
+  position: relative;
+  cursor: none;
+  transition: all 0.4s;
+  overflow: hidden;
+}
+
+/* Left accent bar */
+.skill-node::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--cyan);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.4s;
+}
+
+.skill-node:hover {
+  background: rgba(31, 41, 55, 0.9);
+  border-color: rgba(0, 240, 255, 0.3);
+  box-shadow: 0 0 40px rgba(0, 240, 255, 0.08);
+  transform: translateX(4px);
+}
+
+.skill-node:hover::before {
+  transform: scaleY(1);
+}
+
+/* ── SKILL CONTENT ── */
+.skill-icon {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+  filter: grayscale(0.5);
+  transition: filter 0.3s;
+}
+
+.skill-node:hover .skill-icon {
+  filter: grayscale(0);
+}
+
+.skill-name {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.3rem;
+}
+
+.skill-level {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  color: var(--cyan);
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+  opacity: 0.7;
+}
+
+.skill-desc {
+  font-size: 0.82rem;
+  color: var(--white-dim);
+  line-height: 1.6;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s;
+}
+
+.skill-node:hover .skill-desc {
+  max-height: 100px;
+  opacity: 1;
+}
+
+/* ── SKILL PROGRESS BAR ── */
+.skill-bar-wrap {
+  margin-top: 1rem;
+  height: 2px;
+  background: rgba(229, 231, 235, 0.1);
+  position: relative;
+}
+
+.skill-bar {
+  height: 100%;
+  background: var(--cyan);
+  position: relative;
+  transition: width 1s ease;
+}
+
+.skill-bar::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -2px;
+  width: 4px;
+  height: 6px;
+  background: var(--cyan);
+  box-shadow: 0 0 10px var(--cyan);
+}
