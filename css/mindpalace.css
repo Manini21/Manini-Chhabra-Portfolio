@@ -1,0 +1,176 @@
+/* ============================================================
+   MINDPALACE.CSS — About / Mind Palace section
+   ============================================================ */
+
+#mind-palace {
+  background: var(--black);
+}
+
+/* ── GRID LAYOUT ── */
+.mind-palace-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+/* ── PORTRAIT ── */
+.portrait-frame {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  max-height: 600px;
+  overflow: hidden;
+  background: #0a0d14;
+  border: 1px solid rgba(0, 240, 255, 0.1);
+}
+
+/* Atmospheric overlay */
+.portrait-frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 30%, rgba(100, 120, 160, 0.15), transparent 70%),
+    radial-gradient(ellipse 100% 40% at 50% 100%, rgba(0, 240, 255, 0.05), transparent),
+    linear-gradient(180deg, transparent 40%, rgba(15, 15, 20, 0.8) 100%);
+  z-index: 2;
+}
+
+/* Scan line animation */
+.portrait-frame::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--cyan), transparent);
+  opacity: 0.3;
+  animation: scanLine 4s linear infinite;
+  z-index: 4;
+}
+
+@keyframes scanLine {
+  from { top: 0%; }
+  to   { top: 100%; }
+}
+
+.portrait-silhouette {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 1;
+}
+
+.portrait-silhouette svg {
+  height: 90%;
+  opacity: 0.7;
+  filter: drop-shadow(0 0 40px rgba(0, 240, 255, 0.1));
+}
+
+.portrait-caption {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  z-index: 3;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  color: var(--cyan);
+  opacity: 0.6;
+  text-transform: uppercase;
+}
+
+.portrait-meta {
+  margin-top: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  color: rgba(0, 240, 255, 0.3);
+  line-height: 1.8;
+}
+
+/* ── ABOUT TEXT ── */
+.about-main-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  line-height: 1.5;
+  color: var(--white);
+  margin-bottom: 3rem;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--cyan);
+}
+
+/* ── TIMELINE ── */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--cyan), transparent);
+  opacity: 0.3;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 2rem;
+  opacity: 0;
+  transform: translateX(-10px);
+}
+
+.timeline-item.visible {
+  animation: fadeSlide 0.5s forwards;
+}
+
+@keyframes fadeSlide {
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Diamond marker */
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -2rem;
+  top: 0.35rem;
+  width: 8px;
+  height: 8px;
+  background: var(--black);
+  border: 1px solid var(--cyan);
+  transform: rotate(45deg);
+}
+
+.timeline-item:first-child::before {
+  background: var(--cyan);
+}
+
+.timeline-year {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  color: var(--cyan);
+  opacity: 0.6;
+  margin-bottom: 0.3rem;
+}
+
+.timeline-title {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.3rem;
+}
+
+.timeline-desc {
+  font-size: 0.82rem;
+  color: var(--white-dim);
+  line-height: 1.6;
+}

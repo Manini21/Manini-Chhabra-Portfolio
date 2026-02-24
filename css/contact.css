@@ -1,0 +1,119 @@
+/* ============================================================
+   CONTACT.CSS — Open Channels / Contact section
+   ============================================================ */
+
+#contact {
+  background: linear-gradient(180deg, var(--black) 0%, #080a10 100%);
+  border-top: 1px solid rgba(0, 240, 255, 0.06);
+}
+
+/* ── HEADING ── */
+.contact-heading {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  color: var(--white-dim);
+  max-width: 600px;
+  line-height: 1.6;
+  margin-bottom: 4rem;
+}
+
+/* ── GRID ── */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 4rem;
+}
+
+/* ── CONTACT BUTTON ── */
+.contact-btn {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.5rem 2rem;
+  background: rgba(31, 41, 55, 0.4);
+  border: 1px solid rgba(0, 240, 255, 0.1);
+  color: var(--white);
+  text-decoration: none;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+  cursor: none;
+}
+
+.contact-btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 240, 255, 0.06) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.contact-btn:hover {
+  border-color: rgba(0, 240, 255, 0.35);
+  background: rgba(31, 41, 55, 0.8);
+  box-shadow: 0 0 30px rgba(0, 240, 255, 0.08);
+  transform: translateY(-3px);
+}
+
+.contact-btn:hover::before {
+  opacity: 1;
+}
+
+.contact-btn-icon {
+  font-size: 1.5rem;
+  filter: grayscale(0.3);
+  flex-shrink: 0;
+}
+
+.contact-btn-info {
+  flex: 1;
+}
+
+.contact-btn-label {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  color: var(--cyan);
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+  opacity: 0.7;
+}
+
+.contact-btn-text {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--white);
+}
+
+.contact-btn-arrow {
+  font-size: 1.2rem;
+  color: var(--cyan);
+  opacity: 0;
+  transform: translateX(-5px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.contact-btn:hover .contact-btn-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ── CONFIDENTIAL STAMP ── */
+.confidential-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  border: 2px solid rgba(229, 231, 235, 0.1);
+  padding: 0.6rem 1.5rem;
+  color: rgba(229, 231, 235, 0.15);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+  transform: rotate(-2deg);
+  margin-top: 2rem;
+}
